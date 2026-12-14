@@ -6,7 +6,10 @@ discount: 33% off annual plans
 code:
 starts: 2026-12-15
 ends: 2027-01-10
-description: Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox.
-image:
-logo:
-relation: I built it
+description: Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox
+image: https://www.trulyinbox.com/og.png
+logo: https://www.trulyinbox.com/apple-touch-icon.png
+relation: I built it or work on it
+added: 2026-12-14
+submitter: saurav07092000
+source: #6

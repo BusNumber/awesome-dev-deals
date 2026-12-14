@@ -53,6 +53,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (2)
   - [Developer tools](#developer-tools) (1)
+  - [Email](#email) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps) (5)
   - [Security](#security) (1)
@@ -63,7 +64,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
   - [Developer tools](#developer-tools-1) (8)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
-  - [Email](#email) (7)
+  - [Email](#email-1) (7)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (4)
@@ -97,6 +98,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+
+### Email
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [TrulyInbox](https://www.trulyinbox.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox | **33% off annual plans** | Starts&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.trulyinbox.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 ### SEO and marketing
 

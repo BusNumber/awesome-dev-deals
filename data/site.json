@@ -1103,6 +1103,21 @@
    "logo": "https://tidymac.space/apple-touch-tidy.png"
   },
   {
+   "id": "trulyinbox",
+   "name": "TrulyInbox",
+   "url": "https://www.trulyinbox.com/pricing/",
+   "section": "christmas",
+   "category": "email",
+   "discount": "33% off annual plans",
+   "code": "",
+   "starts": "2026-12-15",
+   "ends": "2027-01-10",
+   "description": "Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox",
+   "added": "2026-12-14",
+   "image": "https://www.trulyinbox.com/og.png",
+   "logo": "https://www.trulyinbox.com/apple-touch-icon.png"
+  },
+  {
    "id": "turbostarter",
    "name": "TurboStarter",
    "url": "https://www.turbostarter.dev/",

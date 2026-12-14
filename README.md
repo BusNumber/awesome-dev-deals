@@ -52,7 +52,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [Christmas deals](#christmas-deals)
   - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (2)
-  - [Developer tools](#developer-tools) (1)
+  - [Developer tools](#developer-tools) (2)
   - [Email](#email) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps) (5)
@@ -97,6 +97,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | **30% off the first year of the Yearly plan** with code `HOLIDAY30` | Starts&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 ### Email

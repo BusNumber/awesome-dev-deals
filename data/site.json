@@ -143,6 +143,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "aso-atlas",
+   "name": "ASO Atlas",
+   "url": "https://asoatlas.com/",
+   "section": "christmas",
+   "category": "dev",
+   "discount": "30% off the first year of the Yearly plan",
+   "code": "HOLIDAY30",
+   "starts": "2026-12-15",
+   "ends": "2027-01-05",
+   "description": "App Store keyword research and rank tracking for iOS, Mac and Google Play apps",
+   "added": "2026-12-14",
+   "image": "https://asoatlas.com/og-image.png?v=1",
+   "logo": "https://asoatlas.com/apple-touch-icon.png"
+  },
+  {
    "id": "atlas-cloud",
    "name": "Atlas Cloud",
    "url": "https://www.atlascloud.ai/",

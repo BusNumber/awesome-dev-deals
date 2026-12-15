@@ -85,6 +85,20 @@
  ],
  "deals": [
   {
+   "id": "3droomdesign-ai",
+   "name": "3DRoomDesign.ai",
+   "url": "https://3droomdesign.ai/pricing",
+   "section": "christmas",
+   "category": "media",
+   "discount": "20% off first month + 10% off first credit pack (excl. Lite)",
+   "code": "",
+   "starts": "2026-12-15",
+   "ends": "2026-12-27",
+   "description": "Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI",
+   "added": "2026-12-15",
+   "image": "https://cdn.3droomdesign.ai/3d_room_design/assets/web/social/og-cover.9fe7330cd591.jpg"
+  },
+  {
    "id": "ai-teleprompter",
    "name": "AI Teleprompter",
    "url": "https://aiteleprompterapp.com/holiday-sale/",

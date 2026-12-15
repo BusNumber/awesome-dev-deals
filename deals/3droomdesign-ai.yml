@@ -6,7 +6,10 @@ discount: 20% off first month + 10% off first credit pack (excl. Lite)
 code:
 starts: 2026-12-15
 ends: 2026-12-27
-description: Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI.
-image:
+description: Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI
+image: https://cdn.3droomdesign.ai/3d_room_design/assets/web/social/og-cover.9fe7330cd591.jpg
 logo:
-relation: I built it
+relation: I built it or work on it
+added: 2026-12-15
+submitter: noahBin23
+source: #8

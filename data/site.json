@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -476,19 +476,6 @@
    "added": "2026-12-07",
    "image": "https://hostiger.com/assets/images/og-cover.png",
    "logo": "https://hostiger.com/assets/images/favicon.png"
-  },
-  {
-   "id": "hostinger-vps",
-   "name": "Hostinger VPS",
-   "url": "https://www.hostinger.com/black-friday-vps-deals",
-   "section": "general",
-   "category": "hosting",
-   "discount": "Up to 70% off VPS hosting",
-   "code": "",
-   "starts": "2026-10-19",
-   "ends": "2026-12-14",
-   "description": "KVM virtual private servers with root access",
-   "added": "2026-11-26"
   },
   {
    "id": "image3d",
@@ -1195,6 +1182,20 @@
   }
  ],
  "ended": [
+  {
+   "id": "hostinger-vps",
+   "name": "Hostinger VPS",
+   "url": "https://www.hostinger.com/black-friday-vps-deals",
+   "section": "general",
+   "category": "hosting",
+   "discount": "Up to 70% off VPS hosting",
+   "code": "",
+   "starts": "2026-10-19",
+   "ends": "2026-12-14",
+   "description": "KVM virtual private servers with root access",
+   "added": "2026-11-26",
+   "ended": "2026-12-14"
+  },
   {
    "id": "tangrid",
    "name": "Tangrid",

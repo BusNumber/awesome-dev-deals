@@ -9,7 +9,7 @@ Christmas 2026 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 15 Dec 2026
+Last updated 16 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -67,11 +67,11 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Email](#email-1) (7)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
-  - [SEO and marketing](#seo-and-marketing-1) (4)
+  - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity) (4)
-  - [Mac and desktop apps](#mac-and-desktop-apps-1) (8)
-  - [Security](#security-1) (3)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (6)
+  - [Security](#security-1) (2)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
 
@@ -100,7 +100,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | **30% off the first year of the Yearly plan** with code `HOLIDAY30` | 15&nbsp;Dec&nbsp;to&nbsp;5&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | 16&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 ### Email
 
@@ -224,7 +224,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [GrackerAI](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Tracks how a B2B software brand shows up in answers from AI search engines | **20% off** with code `BF2026` | 27&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Minilytics](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Open source web analytics that ties revenue from Stripe, Polar, Dodo and Razorpay to the post or source that brought each customer | **Lifetime for $49 once, then $100** |  | [Get&nbsp;the&nbsp;deal](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pirsch Analytics](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Cookie-free web analytics service with an API, hosted in the EU | **20% off the first monthly or annual payment** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Powers4GA](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Google Analytics dashboard that shows which sources bring in sales, with Stripe and Dodo Payments revenue and unlimited sites | **Lifetime for $39 once at launch price, then $49** |  | [Get&nbsp;the&nbsp;deal](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -252,13 +251,11 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [ClipBook](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A keyboard-first, open source clipboard history manager for Mac | **50% off, $7.49 instead of $14.99** with code `BLACK26` | 27&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac system monitor that puts CPU, GPU, memory, disk, network, sensor and battery stats in the menu bar | **50% off iStat Menus and Pinwheel** |  | [Get&nbsp;the&nbsp;deal](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Once Upon Your Mac bundle](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Black Friday bundle of 12 indie Mac apps, including Unclutter, Moom, DaisyDisk, BetterZip, TextSniper and Default Folder X | **75% off 12 Mac apps as a bundle, $59.99** |  | [Get&nbsp;the&nbsp;deal](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Parallels Desktop](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Software that runs Windows, Linux and other operating systems in virtual machines on a Mac | **Up to 50% off Parallels Desktop licenses** |  | [Get&nbsp;the&nbsp;deal](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Proxyman](https://proxyman.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | HTTP and HTTPS debugging proxy for macOS, iOS, Windows and Linux | **30% off** with code `BF2026` |  | [Get&nbsp;the&nbsp;deal](https://proxyman.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Screen Studio](https://screen.studio/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A screen recorder for Mac that adds automatic zooms, cursor motion and framing to product demos and tutorials | **40% off the first year** with code `BLACKFRIDAY26` |  | [Get&nbsp;the&nbsp;deal](https://screen.studio/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [ScreenSage Pro](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion | **46% off the lifetime license, $79.90 instead of $149** | 26&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [TablePlus](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Native database GUI client for relational and NoSQL databases | **35% off** |  | [Get&nbsp;the&nbsp;deal](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Security
@@ -267,7 +264,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Dashlane](https://www.dashlane.com/pricing-personal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A password manager for individuals and families that stores logins, passkeys and payment details and fills them across devices | **60% off personal plans** |  | [Get&nbsp;the&nbsp;deal](https://www.dashlane.com/pricing-personal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [OffSeq Breach](https://breach.offseq.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Monitors leak datasets and forums for credentials tied to your domains and sends alerts | **50% off all plans** |  | [Get&nbsp;the&nbsp;deal](https://breach.offseq.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [SSOJet](https://ssojet.com/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Enterprise SSO, SCIM and directory sync API for B2B SaaS apps | **20% off** with code `BF2026` | Until&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://ssojet.com/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 <!-- deals:end -->
 
 <!-- ended:start -->
@@ -281,6 +277,10 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [ClipBook](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A keyboard-first, open source clipboard history manager for Mac | 50% off, $7.49 instead of $14.99 | 15&nbsp;Dec |
+| [GrackerAI](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Tracks how a B2B software brand shows up in answers from AI search engines | 20% off | 15&nbsp;Dec |
+| [ScreenSage Pro](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion | 46% off the lifetime license, $79.90 instead of $149 | 15&nbsp;Dec |
+| [SSOJet](https://ssojet.com/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Enterprise SSO, SCIM and directory sync API for B2B SaaS apps | 20% off | 15&nbsp;Dec |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | KVM virtual private servers with root access | Up to 70% off VPS hosting | 14&nbsp;Dec |
 | [Tangrid](https://tangrid.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac window manager for tiling, snapping and tab grouping, with a window switcher | 25% off | 11&nbsp;Dec |
 | [Abstract API](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Utility APIs for email validation, IP geolocation, phone validation and company enrichment | 20% off any plan, monthly or annual | 10&nbsp;Dec |

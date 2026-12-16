@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -253,20 +253,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": "clipbook",
-   "name": "ClipBook",
-   "url": "https://clipbook.app/",
-   "section": "general",
-   "category": "desktop",
-   "discount": "50% off, $7.49 instead of $14.99",
-   "code": "BLACK26",
-   "starts": "2026-11-27",
-   "ends": "2026-12-15",
-   "description": "A keyboard-first, open source clipboard history manager for Mac",
-   "added": "2026-11-27",
-   "image": "https://clipbook.app/images/og-image.png"
-  },
-  {
    "id": "cloudflare-startups",
    "name": "Cloudflare for Startups",
    "url": "https://www.cloudflare.com/startups/",
@@ -418,20 +404,6 @@
    "description": "Git GUI client plus GitLens for IDEs and related Git tooling",
    "added": "2026-11-26",
    "noutm": true
-  },
-  {
-   "id": "grackerai",
-   "name": "GrackerAI",
-   "url": "https://gracker.ai/blog/black-friday-deals",
-   "section": "general",
-   "category": "marketing",
-   "discount": "20% off",
-   "code": "BF2026",
-   "starts": "2026-11-27",
-   "ends": "2026-12-15",
-   "description": "Tracks how a B2B software brand shows up in answers from AI search engines",
-   "added": "2026-11-27",
-   "image": "https://gracker.ai/blog/images/black-friday-deals.jpg"
   },
   {
    "id": "halopen",
@@ -954,20 +926,6 @@
    "logo": "https://screen.studio/landing/brand/apple-touch-icon.png"
   },
   {
-   "id": "screensage-pro",
-   "name": "ScreenSage Pro",
-   "url": "https://screensage.pro/bf2026",
-   "section": "general",
-   "category": "desktop",
-   "discount": "46% off the lifetime license, $79.90 instead of $149",
-   "code": "",
-   "starts": "2026-11-26",
-   "ends": "2026-12-15",
-   "description": "A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion",
-   "added": "2026-11-27",
-   "image": "https://screensage.pro/images/og.png"
-  },
-  {
    "id": "securing-laravel",
    "name": "Securing Laravel",
    "url": "https://securinglaravel.com/black-friday",
@@ -1019,19 +977,6 @@
    "starts": "",
    "ends": "",
    "description": "shadcn/ui components, blocks and templates",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "ssojet",
-   "name": "SSOJet",
-   "url": "https://ssojet.com/blog/black-friday-deals",
-   "section": "general",
-   "category": "security",
-   "discount": "20% off",
-   "code": "BF2026",
-   "starts": "",
-   "ends": "2026-12-15",
-   "description": "Enterprise SSO, SCIM and directory sync API for B2B SaaS apps",
    "added": "2026-11-26"
   },
   {
@@ -1211,6 +1156,65 @@
   }
  ],
  "ended": [
+  {
+   "id": "clipbook",
+   "name": "ClipBook",
+   "url": "https://clipbook.app/",
+   "section": "general",
+   "category": "desktop",
+   "discount": "50% off, $7.49 instead of $14.99",
+   "code": "BLACK26",
+   "starts": "2026-11-27",
+   "ends": "2026-12-15",
+   "description": "A keyboard-first, open source clipboard history manager for Mac",
+   "added": "2026-11-27",
+   "image": "https://clipbook.app/images/og-image.png",
+   "ended": "2026-12-15"
+  },
+  {
+   "id": "grackerai",
+   "name": "GrackerAI",
+   "url": "https://gracker.ai/blog/black-friday-deals",
+   "section": "general",
+   "category": "marketing",
+   "discount": "20% off",
+   "code": "BF2026",
+   "starts": "2026-11-27",
+   "ends": "2026-12-15",
+   "description": "Tracks how a B2B software brand shows up in answers from AI search engines",
+   "added": "2026-11-27",
+   "image": "https://gracker.ai/blog/images/black-friday-deals.jpg",
+   "ended": "2026-12-15"
+  },
+  {
+   "id": "screensage-pro",
+   "name": "ScreenSage Pro",
+   "url": "https://screensage.pro/bf2026",
+   "section": "general",
+   "category": "desktop",
+   "discount": "46% off the lifetime license, $79.90 instead of $149",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-15",
+   "description": "A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion",
+   "added": "2026-11-27",
+   "image": "https://screensage.pro/images/og.png",
+   "ended": "2026-12-15"
+  },
+  {
+   "id": "ssojet",
+   "name": "SSOJet",
+   "url": "https://ssojet.com/blog/black-friday-deals",
+   "section": "general",
+   "category": "security",
+   "discount": "20% off",
+   "code": "BF2026",
+   "starts": "",
+   "ends": "2026-12-15",
+   "description": "Enterprise SSO, SCIM and directory sync API for B2B SaaS apps",
+   "added": "2026-11-26",
+   "ended": "2026-12-15"
+  },
   {
    "id": "hostinger-vps",
    "name": "Hostinger VPS",

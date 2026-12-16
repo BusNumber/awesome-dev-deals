@@ -59,6 +59,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Security](#security) (1)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
@@ -70,7 +71,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity) (4)
-  - [Mac and desktop apps](#mac-and-desktop-apps-1) (6)
+  - [Mac and desktop apps](#mac-and-desktop-apps-2) (6)
   - [Security](#security-1) (2)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
@@ -140,6 +141,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+### Mac and desktop apps
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Linger](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Local-first native Mac app for collecting design references, color palettes, visual recall, and spatial moodboards with zero desktop telemetry | **20% off Lifetime ($63) & Personal ($31), no code needed** | 16&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-general-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-general-light.png" alt="" width="100%"></picture>
 

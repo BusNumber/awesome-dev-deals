@@ -545,6 +545,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "linger",
+   "name": "Linger",
+   "url": "https://withlinger.com/new-year/",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "20% off Lifetime ($63) & Personal ($31), no code needed",
+   "code": "",
+   "starts": "2026-12-16",
+   "ends": "2027-01-15",
+   "description": "Local-first native Mac app for collecting design references, color palettes, visual recall, and spatial moodboards with zero desktop telemetry",
+   "added": "2026-12-16",
+   "image": "https://withlinger.com/assets/og/home-en.jpg",
+   "logo": "https://withlinger.com/assets/email/linger-logo.png"
+  },
+  {
    "id": "lottiefiles",
    "name": "LottieFiles",
    "url": "https://lottiefiles.com/pricing",

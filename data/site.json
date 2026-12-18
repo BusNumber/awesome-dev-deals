@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -602,19 +602,6 @@
    "image": "https://mailbluster.com/wp-content/uploads/2020/06/mailbluster-logo.png"
   },
   {
-   "id": "mailerlite",
-   "name": "MailerLite",
-   "url": "https://www.mailerlite.com/black-friday-deal",
-   "section": "general",
-   "category": "email",
-   "discount": "26% off an annual plan",
-   "code": "LITEFRIDAY26",
-   "starts": "2026-11-17",
-   "ends": "2026-12-18",
-   "description": "Email marketing platform with automation, landing pages and an API",
-   "added": "2026-11-26"
-  },
-  {
    "id": "mailsketch",
    "name": "MailSketch",
    "url": "https://mailsketch.com/pricing",
@@ -1187,6 +1174,20 @@
   }
  ],
  "ended": [
+  {
+   "id": "mailerlite",
+   "name": "MailerLite",
+   "url": "https://www.mailerlite.com/black-friday-deal",
+   "section": "general",
+   "category": "email",
+   "discount": "26% off an annual plan",
+   "code": "LITEFRIDAY26",
+   "starts": "2026-11-17",
+   "ends": "2026-12-18",
+   "description": "Email marketing platform with automation, landing pages and an API",
+   "added": "2026-11-26",
+   "ended": "2026-12-18"
+  },
   {
    "id": "proweblook",
    "name": "ProWebLook",

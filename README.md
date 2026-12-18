@@ -55,7 +55,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Developer tools](#developer-tools) (2)
   - [Email](#email) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (5)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (6)
   - [Security](#security) (1)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
@@ -120,6 +120,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [BabaPic](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally | **50% off Pro (about $9.50, was $19)** with code `BABAPIC2026` | 12&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Clearpane](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac app that explains hundreds of macOS processes and says whether each is safe to quit, with a menu bar status icon | **53% off: $19 to $9 one-time for 2 Macs, no code** | 9&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | **30% off the first payment on any Pro plan** with code `HOLIDAY` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Headroom for Mac](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac app that finds and safely clears caches, Xcode data, old node\_modules and leftover AI agent worktrees. Free scan, then pay once | **30% off: $13.30 instead of $19, one-time purchase** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | **Lifetime license at half price, $9.99 instead of $19.99** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |

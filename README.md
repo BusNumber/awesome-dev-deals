@@ -56,7 +56,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Email](#email) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps) (6)
-  - [Security](#security) (1)
+  - [Security](#security) (2)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (1)
@@ -130,6 +130,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [AppSec.training](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Application security, DevSecOps and secure SDLC training on the web | **50% off all courses** with code `XMAS50` | 19&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Scanify](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score | **50% off Lifetime Pro, $29 to $14.50** with code `HOLIDAY` | 11&nbsp;Dec&nbsp;to&nbsp;2&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>

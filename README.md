@@ -63,7 +63,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
-  - [Developer tools](#developer-tools-1) (7)
+  - [Developer tools](#developer-tools-1) (8)
   - [Hosting and cloud](#hosting-and-cloud-1) (2)
   - [Email](#email-1) (7)
   - [Design and UI](#design-and-ui) (5)
@@ -186,6 +186,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [GitKraken](https://www.gitkraken.com/pricing) | Git GUI client plus GitLens for IDEs and related Git tooling | **60% off Pro** |  | [Get&nbsp;the&nbsp;deal](https://www.gitkraken.com/pricing) |
 | [HOL Guard](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A firewall for any AI agent that checks agent tool calls before they run | **30% off** with code `PROTECT-YOUR-AGENT` |  | [Get&nbsp;the&nbsp;deal](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [JetBrains for Startups](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | IntelliJ IDEA, PyCharm, WebStorm and the rest of the IDEs and team tools, for startups founded in the last five years | **50% off all JetBrains tools for up to five years** |  | [Get&nbsp;the&nbsp;deal](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Ofox DeepSeek API Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates | **50% off DeepSeek official weekend rates** | Starts&nbsp;19&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [PostHog for Startups](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Product analytics, session replay, error tracking and a data warehouse in one platform, with partner perks for early teams | **$50,000 in credits for 12 months** |  | [Get&nbsp;the&nbsp;deal](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [WPDeveloper](https://wpdeveloper.com/bfcm2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | WordPress plugins and templates, including Essential Addons and Templately | **Up to 75% off select plugins** |  | [Get&nbsp;the&nbsp;deal](https://wpdeveloper.com/bfcm2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 

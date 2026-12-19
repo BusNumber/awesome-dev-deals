@@ -64,7 +64,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
   - [Developer tools](#developer-tools-1) (8)
-  - [Hosting and cloud](#hosting-and-cloud-1) (2)
+  - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email-1) (6)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
@@ -197,6 +197,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Cloudflare for Startups](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding | **$10k in credits, up to $350k for funded startups** |  | [Get&nbsp;the&nbsp;deal](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [DeployHQ](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Deployment service that builds and ships code from Git repositories to your servers | **50% off for 3 months** |  | [Get&nbsp;the&nbsp;deal](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [PepeHost](https://pepehost.eu/en/minecraft-server-hosting?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Minecraft server hosting in Europe with servers in Germany, a Pterodactyl panel and a 7-day free test server | **10% extra balance on every top-up** with code `PEPEHOST10` |  | [Get&nbsp;the&nbsp;deal](https://pepehost.eu/en/minecraft-server-hosting?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Email
 

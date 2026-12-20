@@ -9,7 +9,7 @@ Christmas 2026 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 20 Dec 2026
+Last updated 21 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -63,7 +63,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
-  - [Developer tools](#developer-tools-1) (8)
+  - [Developer tools](#developer-tools-1) (7)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email-1) (6)
   - [Design and UI](#design-and-ui) (5)
@@ -187,7 +187,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [GitKraken](https://www.gitkraken.com/pricing) | Git GUI client plus GitLens for IDEs and related Git tooling | **60% off Pro** |  | [Get&nbsp;the&nbsp;deal](https://www.gitkraken.com/pricing) |
 | [HOL Guard](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A firewall for any AI agent that checks agent tool calls before they run | **30% off** with code `PROTECT-YOUR-AGENT` |  | [Get&nbsp;the&nbsp;deal](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [JetBrains for Startups](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | IntelliJ IDEA, PyCharm, WebStorm and the rest of the IDEs and team tools, for startups founded in the last five years | **50% off all JetBrains tools for up to five years** |  | [Get&nbsp;the&nbsp;deal](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Ofox DeepSeek API Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates | **50% off DeepSeek official weekend rates** | 19&nbsp;Dec&nbsp;to&nbsp;20&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [PostHog for Startups](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Product analytics, session replay, error tracking and a data warehouse in one platform, with partner perks for early teams | **$50,000 in credits for 12 months** |  | [Get&nbsp;the&nbsp;deal](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [WPDeveloper](https://wpdeveloper.com/bfcm2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | WordPress plugins and templates, including Essential Addons and Templately | **Up to 75% off select plugins** |  | [Get&nbsp;the&nbsp;deal](https://wpdeveloper.com/bfcm2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
@@ -286,6 +285,7 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [Ofox DeepSeek API Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates | 50% off DeepSeek official weekend rates | 20&nbsp;Dec |
 | [MailerLite](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing platform with automation, landing pages and an API | 26% off an annual plan | 18&nbsp;Dec |
 | [ProWebLook](https://proweblook.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Verification & data APIs (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server | 30% off never-expiring API credit packs & plans | 16&nbsp;Dec |
 | [ClipBook](https://clipbook.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A keyboard-first, open source clipboard history manager for Mac | 50% off, $7.49 instead of $14.99 | 15&nbsp;Dec |

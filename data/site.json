@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -727,21 +727,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "ofox-deepseek-api-weekend-pass",
-   "name": "Ofox DeepSeek API Weekend Pass",
-   "url": "https://ofox.ai/promo/deepseek-weekend",
-   "section": "general",
-   "category": "dev",
-   "discount": "50% off DeepSeek official weekend rates",
-   "code": "",
-   "starts": "2026-12-19",
-   "ends": "2026-12-20",
-   "description": "Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates",
-   "added": "2026-12-18",
-   "image": "https://ofox.ai/promo-assets/deepseek-weekend.png",
-   "logo": "https://ofox.ai/apple-icon.png"
-  },
-  {
    "id": "once-upon-your-mac",
    "name": "Once Upon Your Mac bundle",
    "url": "https://unclutterapp.com/bundle/",
@@ -1204,6 +1189,22 @@
   }
  ],
  "ended": [
+  {
+   "id": "ofox-deepseek-api-weekend-pass",
+   "name": "Ofox DeepSeek API Weekend Pass",
+   "url": "https://ofox.ai/promo/deepseek-weekend",
+   "section": "general",
+   "category": "dev",
+   "discount": "50% off DeepSeek official weekend rates",
+   "code": "",
+   "starts": "2026-12-19",
+   "ends": "2026-12-20",
+   "description": "Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates",
+   "added": "2026-12-18",
+   "image": "https://ofox.ai/promo-assets/deepseek-weekend.png",
+   "logo": "https://ofox.ai/apple-icon.png",
+   "ended": "2026-12-20"
+  },
   {
    "id": "mailerlite",
    "name": "MailerLite",

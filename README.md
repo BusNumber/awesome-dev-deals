@@ -59,6 +59,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Security](#security) (2)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
+  - [Productivity](#productivity) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
@@ -70,7 +71,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
-  - [Productivity](#productivity) (4)
+  - [Productivity](#productivity-1) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-2) (6)
   - [Security](#security-1) (2)
 - [Deals you missed](#deals-you-missed): these have ended
@@ -143,6 +144,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+### Productivity
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Koofr](https://koofr.eu/new-year-discount/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Koofr is a secure and reliable EU based cloud storage that respects your privacy. Access via web, desktop, mobile, WebDAV and rclone | **Code NY2027 for a 35% OFF on gift cards 250 GB and larger.** with code `NY2027` | 21&nbsp;Dec&nbsp;to&nbsp;3&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://koofr.eu/new-year-discount/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Mac and desktop apps
 
